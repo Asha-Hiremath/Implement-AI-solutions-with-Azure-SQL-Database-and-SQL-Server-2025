@@ -1,0 +1,5 @@
+$AzureUserName="odl_user_2161542@sandboxailabs1008.onmicrosoft.com"
+$AzurePassword="umit42VAP*CE"
+$AzureTenantID="c86ec4bf-2272-432e-bbdb-be69a641b053"
+$AzureSubscriptionID="dc4b9c51-467a-4846-b06b-a1ef4a7aba23"
+$DeploymentID="2161542"
